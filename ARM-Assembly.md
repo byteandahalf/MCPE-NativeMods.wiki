@@ -1,0 +1,1 @@
+MCPE is written in C++, which can't be decompiled back to readable code, it can only be disassembled back into ARM assembly code. Because of this, you will need some ARM knowledge in order to understand the MCPE code. I can help a little bit:
