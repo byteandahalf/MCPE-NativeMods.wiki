@@ -1,5 +1,7 @@
 In order to make mods, there are a few things you need. It is **highly** recommended that you use a PC or a Mac, but you can also make mods directly on your Android device (not sure about iOS devices). I will split this into a PC, Mac, or Android section:
 
+* **YOU WILL NEED SOME BASIC ARM ASSEMBLY KNOWLEDGE FOR MODDING**
+
 ## **If you're using a PC**
 * **The Android SDK and NDK:** You will need to have the Android SDK and NDK installed. I recommend installing them in C:\
 * **Apache Ant:** You will need this for installing as well
