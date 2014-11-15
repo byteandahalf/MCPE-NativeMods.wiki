@@ -3,7 +3,7 @@ In order to make mods, there are a few things you need. It is **highly** recomme
 * **YOU WILL NEED SOME BASIC ARM ASSEMBLY KNOWLEDGE FOR MODDING**
 
 ## **If you're using a PC**
-* **IDA Evaluation Version** IDA(https://www.hex-rays.com/products/ida/support/download_demo.shtml/) is literally the best program ever. This program will disassemble the game's library and allow you to view everything.
+* **IDA Evaluation Version** IDA https://www.hex-rays.com/products/ida/support/download_demo.shtml/ is literally the best program ever. This program will disassemble the game's library and allow you to view everything.
 * **The Android SDK and NDK:** You will need to have the Android SDK and NDK installed. I recommend installing them in C:\
 * **Apache Ant:** You will need this for installing as well
 * **A text editor:** You will need some sort of text editor for writing the code. I recommend [Sublime Text](http://sublimetext.com/) or [Notepad++](http://notepad-plus-plus.org/)
