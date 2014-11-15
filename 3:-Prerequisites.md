@@ -10,5 +10,4 @@ In order to make mods, there are a few things you need. It is **highly** recomme
 
 ## **If you're using an Android device**
 * **AIDE: The Android IDE (With NDK installed):** [AIDE](https://play.google.com/store/apps/details?id=com.aide.ui&hl=en/) is your best friend. This app will allow you to write (with the pro version) and build your mod all on your Android device, as well as view and search in the MCPE lib. You will need to go to settings and select the install extra 50MB NDK option.
-
-## **A text/code editor app:** If you don't have the [paid version of AIDE](https://play.google.com/store/apps/details?id=com.aide.premium.key&hl=en/), you won't be able to edit the code of your mod, so you'll need to have a backup text editor for writing your code.
+* **A text/code editor app:** If you don't have the [paid version of AIDE](https://play.google.com/store/apps/details?id=com.aide.premium.key&hl=en/), you won't be able to edit the code of your mod, so you'll need to have a backup text editor for writing your code.
