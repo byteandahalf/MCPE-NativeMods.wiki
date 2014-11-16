@@ -8,16 +8,21 @@ Well, that can't go without a long explanation. The way that substrate hooks ano
 You see a function in MCPE's lib you want to hook, let's say it was GameMode::useItemOn. IDA has that function like this:  
 `GameMode::useItemOn(GameMode* this, Player&, ItemInstance*, TilePos const&, signed char, Vec3 const&)`  
 Now to mangle this name, just do this:  
-1. Start off with _ZN for Android or __ZN for iOS.
-2. Add the length of the class name. Here, GameMode is 8 letters long. (_ZN8)
-3. Now add the class name. (_ZN8GameMode)
-4. Now add the length of the function name. Here, useItemOn is 9 letters. (_ZN8GameMode9)
-5. Now add the function name. (_ZN8GameMode9useItemOn)
-6. Now add a capital E. This queues the start of the parameters. (_ZN8GameMode9useItemOnE)
-7. Now add the parameters using the following key:
+  
+1. Start off with _ZN for Android or __ZN for iOS.  
+2. Add the length of the class name. Here, GameMode is 8 letters long. (_ZN8)  
+3. Now add the class name. (_ZN8GameMode)  
+4. Now add the length of the function name. Here, useItemOn is 9 letters. (_ZN8GameMode9)  
+5. Now add the function name. (_ZN8GameMode9useItemOn)  
+6. Now add a capital E. This queues the start of the parameters. (_ZN8GameMode9useItemOnE)  
+7. Now add the parameters using the following key:  
 * If the parameter is a pointer (has a *), then add P, then the length of the name, then the name. (P4Item)
 * If the parameter is a const (has the word const) add a K, the length of the name, then the name. (K4Item)
 * If the parameter is a reference (has an &) add an R, the length of the name, then the name (R6Player)
 * If the parameter is a const reference (has const and a &): RK + length of name + name (RK4Vec3)
 * If the parameter is an int, add an i. For floats add f. For bools add b. For chars add a.  
+* If the parameter is none of the above and just a class name (like ItemInstance): name length + name (12ItemInstance)  
+  
 Here are some parameter examples:  
+`(Item*, Level*, const Player&, int, float, bool, float, float, int)  
+// EP4ItemP5LevelRK6Playerifbffi`
