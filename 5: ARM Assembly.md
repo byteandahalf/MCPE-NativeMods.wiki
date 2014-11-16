@@ -16,13 +16,13 @@ Certain registers have different purposes, too. r13 is a stack pointer(SP), it p
 The way the Link Register (r14) works is like this:  
 When you want to jump to a different address, the B instruction is used, like this:  
 `B 0x184A7C`  
-This will jump to address 0x184A7C and start executing from there. However, this is rarely used and will not return. Instead, BL is normally used. The BL instruction beans Branch and Link, meaning that when the CPU jumps to the instruction specified, it sets the Link Register (r14) to the address of the line after the line you're on right now.
+This will jump to address 0x184A7C and start executing from there. However, this is rarely used and will not return. Instead, BL is normally used. The BL instruction beans Branch and Link, meaning that when the CPU jumps to the instruction specified, it sets the Link Register (r14) to the address of the line after the line you're on right now.  
 `
-; semi colons are comments
-0x000000:    BL 0x184A7C ; Branch to the address, but set the link register to the next line's addr (0x000004)
-0x000004:    MOV r1, #5 ; After the above instr is executed, the link register is set to this address and the program continues from here
-...
-0x184A7C:    MOV r2, #9 ; Sets r2 to 9 for whatever, this isn't important
-0x184A80:    MOV PC, LR ; This is a return. It copies the value of the LR (which remember is 0x000004) to the PC (which writing to the PC
-                                              ; Will set it to that address, so it basically jumps back to where we left off. Cool, huh?
+; semi colons are comments  
+0x000000:    BL 0x184A7C ; Branch to the address, but set the link register to the next line's addr (0x000004)  
+0x000004:    MOV r1, #5 ; After the above instr is executed, the link register is set to this address and the program continues from here  
+...  
+0x184A7C:    MOV r2, #9 ; Sets r2 to 9 for whatever, this isn't important  
+0x184A80:    MOV PC, LR ; This is a return. It copies the value of the LR (which remember is 0x000004) to the PC (which writing to the PC  
+                                              ; Will set it to that address, so it basically jumps back to where we left off. Cool, huh?  
 `  
