@@ -31,5 +31,5 @@ Now if you're only going to call a function of MCPE's and not hook and replace o
 ![call](http://i.imgur.com/7ERfTTO.png)  
   
 Now let's put these together and make an explosion wherever you tap:  
-![final](http://i.imgur.com/OzsgmZT.png)  
+![final](http://i.imgur.com/LUSyJ7f.png)  
 This is too complicated for a lot of you to understand now, but it demonstrates both hooks and calls being used at the same time.
