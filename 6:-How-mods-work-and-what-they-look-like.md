@@ -23,6 +23,6 @@ Now to mangle this name, just do this:
 * If the parameter is an int, add an i. For floats add f. For bools add b. For chars add a.  
 * If the parameter is none of the above and just a class name (like ItemInstance): name length + name (12ItemInstance)  
   
-Here are some parameter examples:  
+Here is a parameter example:  
 `(Item*, Level*, const Player&, int, float, bool, float, float, int)`  
 `// EP4ItemP5LevelRK6Playerifbffi`  
