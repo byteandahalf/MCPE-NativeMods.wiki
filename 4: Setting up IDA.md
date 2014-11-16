@@ -36,7 +36,7 @@ Just click "Yes" and it will continue.
 
 Now wait a few minutes, depending on the speed of your computer. The output window at the bottom will say this when it completes:
 
-![finished](http://imgur.com/8yIt0aU)
+![cool](http://imgur.com/8yIt0aU)
 
 
 Now if you're not in graph view, make sure you are. Right click anywhere in the code window (the large, main window I guess), and select Graph View. If this isn't there, you're probably already in graph view. It should look something like this:
@@ -51,4 +51,4 @@ Last step is to find the functions window on the left and click the upper part o
 This will sort all of the function names in alphabetical order.
 
 ## **Now you're done!**
-You're ready to move on to the next step, you have IDA all set up! :)
+Now you have IDA all set up, You're ready to move on to the next step! :)
