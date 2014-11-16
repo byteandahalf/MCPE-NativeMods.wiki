@@ -24,5 +24,5 @@ Now to mangle this name, just do this:
 * If the parameter is none of the above and just a class name (like ItemInstance): name length + name (12ItemInstance)  
   
 Here are some parameter examples:  
-`(Item*, Level*, const Player&, int, float, bool, float, float, int)  
-// EP4ItemP5LevelRK6Playerifbffi`
+`(Item*, Level*, const Player&, int, float, bool, float, float, int)`  
+`// EP4ItemP5LevelRK6Playerifbffi`  
