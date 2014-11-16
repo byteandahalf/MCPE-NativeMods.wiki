@@ -1,1 +1,11 @@
-MCPE is written in C++, which can't be decompiled back to readable code, it can only be disassembled back into ARM assembly code. Because of this, you will need some ARM knowledge in order to understand the MCPE code. I can help a little bit:
+MCPE is written in C++, which can't be decompiled back to readable code, it can only be disassembled back into ARM assembly code. Because of this, you will need some ARM knowledge in order to understand the MCPE code.
+
+## **The ARM processor**
+Mobile devices such as Android and iOS devices run on an ARM processor. This processor reads all of the computer code that is run on the computer, and executes it. You can think of the processor like a bit of code:
+
+Instructions are like functions, these aren't part of the processor, but they are in the code that the processor runs.
+These are functions that will perform some sort of processor-level operation, like modifying registers.
+
+ARM processors have 16 registers. These registers are like variables in a programming language. They hold data, such as numbers or addresses. You can set a register using the MOV instruction.
+
+`MOV r0, #0`
