@@ -25,4 +25,7 @@ Now to mangle this name, just do this:
   
 Here is a parameter example:  
 `(Item*, Level*, const Player&, int, float, bool, float, float, int)`  
-`// EP4ItemP5LevelRK6Playerifbffi`  
+`// EP4ItemP5LevelRK6Playerifbffi`    
+  
+Now if you're only going to call a function of MCPE's and not hook and replace one, you can do it like this:  
+![call](http://i.imgur.com/7ERfTTO.png)  
