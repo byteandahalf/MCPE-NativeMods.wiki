@@ -8,4 +8,5 @@ These are functions that will perform some sort of processor-level operation, li
 
 ARM processors have 16 registers. These registers are like variables in a programming language. They hold data, such as numbers or addresses. You can set a register using the MOV instruction.
 
-`MOV r0, #0`
+`MOV r0, #0`  
+This will move the value of 0 into register 0. In ARM the destination is always the first parameter of the instruction. Parameters are separated by a comma. So this says r0 is the destination, and 0 is what you want to move into there. The # means it's a raw number.
