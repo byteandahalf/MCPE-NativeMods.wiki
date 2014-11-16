@@ -29,3 +29,5 @@ Here is a parameter example:
   
 Now if you're only going to call a function of MCPE's and not hook and replace one, you can do it like this:  
 ![call](http://i.imgur.com/7ERfTTO.png)  
+  
+Now let's put these together and make an explosion wherever you tap:  
