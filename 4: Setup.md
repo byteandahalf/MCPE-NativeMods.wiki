@@ -24,8 +24,15 @@ If you opened an Android lib, you'll see this:
 Don't worry about this, just click "OK".
 
 
-If you're opened an iOS lib, you'll see this:
+If you opened an iOS lib, you'll see this:
 
 ![ios_error](http://i.imgur.com/GSFm8Pz.png)
 
 Just click "Yes" and it will continue.
+
+**IF YOU SEE THIS WINDOW COME UP, CLICK NO**
+
+![proximity-view-warning](http://i.imgur.com/2IPZYT1.png)
+
+Now wait a few minutes, depending on the speed of your computer. You should see this when it completes:
+
