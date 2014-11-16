@@ -10,3 +10,22 @@ Now, open IDA Evaluation Version (see "Prerequisites") and you will see this win
 
 
 Untick "Display at startup". Now select Go.
+When you come to the main window, drag and drop the library from above into the window. You will see this pop up:
+
+![popup](http://i.imgur.com/6i9QmAu.png)
+
+Click the drop down menu that reads "MetaPC (disassemble all opcodes) [metapc]".
+
+Select the option "ARM Little-endian [ARM]", then click the "Set" button. Click "OK".
+If you opened an Android lib, you'll see this:
+
+![droid_error](http://i.imgur.com/oWaUgh8.png)
+
+Don't worry about this, just click "OK".
+
+
+If you're opened an iOS lib, you'll see this:
+
+![ios_error](http://i.imgur.com/GSFm8Pz.png)
+
+Just click "Yes" and it will continue.
