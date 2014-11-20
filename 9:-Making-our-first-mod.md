@@ -4,7 +4,8 @@ So now we know the basics, but let's put these together to make our first basic 
 In this mod, we'll make all client messages read "TEH GAME WAS HAXED!!". Client messages are messages that appear on your screen like "You can only sleep at night", or like this seen in ModPE mods:  
 ![clientmessage](http://i.imgur.com/90f77Rh.png)  
 To do this, we're going to need to find the function that sends client messages and hook it. You can search through the functions window for a while to find this, or I can just tell you that it's Gui::displayClientMessage(string).  
-Now download the mod template file here, navigate to the jni folder, and create a new file called mod.cpp.  
+  
+Now download the mod template file here, navigate to the jni folder, and open the file called mod.cpp.  
 In your mod.cpp file, add the first few important lines:  
 `#include <jni.h>`  
 `#include <mcpelauncher.h>`  
@@ -26,5 +27,5 @@ Now down at the bottom of your mod.cpp file, add the following lines:
 `     return JNI_VERSION_1_2;`  
 `}`  
   
-Your mod file should now look like this:  
+Your mod.cpp file should now look like this:  
 ![temp](http://i.imgur.com/vnjsJxW.png)  
