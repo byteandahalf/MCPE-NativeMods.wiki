@@ -20,4 +20,7 @@ Now down at the bottom of your mod.cpp file, add the following lines:
 `     const char* error = dlerror();`  
 `     if(error) __android_log_print(ANDROID_LOG_INFO, TAG, "dlerror: %s", error);`  
 `     return JNI_VERSION_1_2;`  
-`}`
+`}`  
+  
+Your mod file should now look like this:  
+![temp](http://i.imgur.com/vnjsJxW.png)  
