@@ -8,4 +8,6 @@ To do this, we're going to need to find the function that sends client messages 
 `#include <mcpelauncher.h>`  
 `#include <dlfcn.h>`  
   
-jni.h allows us to use JNI related stuff, such as the JNI_OnLoad macro.
+jni.h allows us to use JNI related stuff, such as the JNI_OnLoad macro.  
+mcpelauncher.h allows us to use functions provided by BlockLauncher (mainly substrate functions like MSHookFunction)  
+dlfcn.h allows us to use dlopen and dlsym. These are used in Android mods rather than MobileSubstrate functions, because of some limitations MS has on Android
