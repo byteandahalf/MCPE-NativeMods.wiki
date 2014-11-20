@@ -10,4 +10,13 @@ To do this, we're going to need to find the function that sends client messages 
   
 **jni.h** allows us to use JNI related stuff, such as the JNI_OnLoad macro.  
 **mcpelauncher.h** allows us to use functions provided by BlockLauncher (mainly substrate functions like MSHookFunction)  
-**dlfcn.h** allows us to use dlopen and dlsym. These are used in Android mods rather than MobileSubstrate functions, because of some limitations MS has on Android
+**dlfcn.h** allows us to use dlopen and dlsym. These are used in Android mods rather than MobileSubstrate functions, because of some limitations MS has on Android  
+  
+Now down at the bottom of your mod.cpp file, add the following lines:  
+`JNIEXPORT jint JNI_OnLoad(JavaVM* vm, void* reserved) {`  
+`void* handle = dlopen("libminecraftpe.so", RTLD_LAZY);`  
+`dlerror();`  
+`// insert mod code here`  
+`const char* error = dlerror();`  
+`if(error) __android_log_print(ANDROID_LOG_INFO, TAG, "dlerror: %s", error);`  
+`return JNI_VERSION_1_2;`  
