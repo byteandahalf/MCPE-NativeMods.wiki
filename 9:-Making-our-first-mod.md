@@ -1,0 +1,6 @@
+So now we know the basics, but let's put these together to make our first basic mod!  
+  
+## **ANDROID:**
+In this mod, we'll make all client messages read "TEH GAME WAS HAXED!!". Client messages are messages that appear on your screen like "You can only sleep at night", or like this seen in ModPE mods:  
+![clientmessage](http://i.imgur.com/90f77Rh.png)  
+To do this, we're going to need to find the function that sends client messages and hook it. You can search through the functions window for a while to find this, or I can just tell you that it's Gui::displayClientMessage(string). In your mod file, add the first few important lines: `
