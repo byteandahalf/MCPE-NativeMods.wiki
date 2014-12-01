@@ -12,8 +12,8 @@ For info on hooking, see [Making our first mod](https://github.com/byteandahalf/
   
 At the top of our mod file we should have our pointers:  
 `static void (*Tile$Tile)(Tile*, int, std::string const&, void*); // The void represents the Material*`  
-`static void (*TileItem$TileItem)(Item*, int); // When making a pointer name for a function, just`  
-`// use the name of the function, but replace the :: with a $`  
+`static void (*TileItem$TileItem)(Item*, int); // When making a pointer name for a`  
+`//  function, just use the name of the function, but replace the :: with a $`  
 `static Tile** Tile$tiles;`  
 `static void** TileItem$vtable;`  
 `std::map <std::string, std::string>* I18n$strings;`  
