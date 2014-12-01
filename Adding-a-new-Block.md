@@ -11,7 +11,7 @@ The first thing you need to do is hook a few functions and fields. We'll go over
 For info on hooking, see [Making our first mod](https://github.com/byteandahalf/MCPE-NativeMods/wiki/9:-Making-our-first-mod).  
   
 At the top of our mod file we should have our pointers:  
-`static void (*Tile$Tile)(Tile*, int, std::string const&, void*); // The void`
+`static void (*Tile$Tile)(Tile*, int, std::string const&, void*); // The void`  
 `// represents the Material*`  
 `static void (*TileItem$TileItem)(Item*, int); // When making a pointer name for a`  
 `//  function, just use the name of the function, but replace the :: with a $`  
