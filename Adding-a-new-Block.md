@@ -19,4 +19,5 @@ At the top of our mod file we should have our pointers:
 `static void** TileItem$vtable;`  
 `std::map <std::string, std::string>* I18n$strings;`  
   
-And that's it. Now we need to go into our JNI_OnLoad initializer and add the hooks.  
+And that's it. Now we need to go into our JNI_OnLoad initializer and add the hooks:  
+![hooks](http://i.imgur.com/2UTVf6Z.png)  
