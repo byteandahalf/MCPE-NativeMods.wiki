@@ -7,7 +7,7 @@ The first thing you need to do is hook a few functions and fields. We'll go over
 * TileItem vtable:* We need to give our TileItem the proper vtable to prevent crashing.
 * I18n::strings:* While this one isn't required, it's important enough if you don't want your block's name to look like tile.mytile.name.  
   
-# Hooking teh stuffs  
+### Hooking teh stuffs  
 For info on hooking, see [Making our first mod](https://github.com/byteandahalf/MCPE-NativeMods/wiki/9:-Making-our-first-mod).  
   
 At the top of our mod file we should have our pointers:  
