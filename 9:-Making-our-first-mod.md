@@ -5,7 +5,7 @@ In this mod, we'll make all client messages read "TEH GAME WAS HAXED!!". Client 
 ![clientmessage](http://i.imgur.com/90f77Rh.png)  
 To do this, we're going to need to find the function that sends client messages and hook it. You can search through the functions window for a while to find this, or I can just tell you that it's Gui::displayClientMessage(string).  
   
-Now download the mod template file [here](https://dl-web.dropbox.com/get/Native%20Mod%20Template.zip?_subject_uid=322228480&w=AAA3TO6LV1nKQKcbyhIZLzYn73ae6qjS6Ko2SaobUEtMEA&dl=1), navigate to the jni folder. Copy your libminecraftpe.so file (that you're using in IDA) into this folder. Now open the file called mod.cpp.  
+Now download the mod template file [here](https://www.dropbox.com/s/26yow2ksddainys/Native%20Mod%20Template.zip?dl=0), navigate to the jni folder. Copy your libminecraftpe.so file (that you're using in IDA) into this folder. Now open the file called mod.cpp.  
 In your mod.cpp file, add the first few important lines:  
 `#include <jni.h>`  
 `#include <mcpelauncher.h>`  
