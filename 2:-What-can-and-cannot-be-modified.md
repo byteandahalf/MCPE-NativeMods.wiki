@@ -1,3 +1,4 @@
+# Functions that cannot be hooked via Substrate  
 MCPE has around 20,000 functions to date, but not all of these functions can be hooked to change the code. The following are instances where a function may be unable to be hooked via substrate.  
 
 
