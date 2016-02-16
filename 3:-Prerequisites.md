@@ -6,6 +6,7 @@ To get started making MCPE mods, you will need a few things. For simplicity, we 
 
 ## Tools  
 **Windows/Mac/Linux**  
+* IDA (the Interactive Disassembler) for disassembling Minecraft and accessing its assembly code
 * A basic code editor. I recommend Notepad++ or Sublime Text (google is your friend)  
 * Some way to transfer files to your Android device (USB connection is fine)  
 
