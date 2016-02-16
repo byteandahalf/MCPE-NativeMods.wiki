@@ -1,0 +1,4 @@
+To mod MCPE, we need to find code that we want to use. Here we will use IDA to find MCPE functions we want to either hook or call.  
+In IDA, you can use the Functions Window to left of the main window to find MCPE code that you may want to use for a mod. It looks something like this:  
+![Functionswindow](http://i.imgur.com/L0A9ML8.png)  
+If you press Ctrl+F inside this window, it will open up a search box at the bottom of the window. You can now type keywords to try and find classes or functions that are associated to code that you want to modify. For example, typing in `Item::` will bring up code for the Item class and various types of Items. It will take a lot of modding practice and looking through the MCPE code to learn what code goes to what.
