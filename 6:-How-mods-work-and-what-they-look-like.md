@@ -1,4 +1,3 @@
-The way a native mod works is by doing something called hooking. Here I will go in depth about hooking.  
 Every program is made up of code. Every app, game, widget, etc, is made of computer code that someone wrote somewhere.
 Android apps are written in Java code and may be extended to use native C or C++ code. MCPE is an example of an app that is built in C++ code.  
 Since C++ programs cannot be decompiled back into C++ very nicely, we cannot modify the original code of the game and then recompile in order to make mods (akin to how PC mods work). What we can do is change MCPE code in its more flexible state: at runtime, when it is stored in memory. To do this, we use the MobileSubstrate framework, written by saurik. This framework allows developers to make modifications to closed-source apps by hooking function calls at runtime, so we can rewrite the code in those apps.  
