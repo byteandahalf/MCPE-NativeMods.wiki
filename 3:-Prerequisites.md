@@ -4,10 +4,11 @@ To get started making MCPE mods, you will need a few things. For simplicity, we 
 * This tutorial assumes you have a basic understanding of the C programming language, including: pointers; addresses; basic data types; and structs.  
 * It is also recommended that you have an understanding of the following C++ features: object structure and virtual function tables (vtables).  
 
-## Tools (Windows or Mac)  
+## Tools  
+**Windows/Mac/Linux**  
 * A basic code editor. I recommend Notepad++ or Sublime Text (google is your friend)  
 * Some way to transfer files to your Android device (USB connection is fine)  
 
-## Tools (Android)  
+**Android**
 * A basic code or text editor (if you will be writing code on your Android device)
 * AIDE (the Android IDE) from the Google Play Store. This app will be used to compile mods.
