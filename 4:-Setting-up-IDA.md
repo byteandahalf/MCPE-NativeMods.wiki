@@ -18,7 +18,6 @@ When you come to the main window, drag and drop libminecraftpe.so into the windo
 
 Click the drop down menu that reads "MetaPC (disassemble all opcodes) [metapc]".
 Select the option "ARM Little-endian [ARM]", then click the "Set" button. Click "OK".
-If you opened an Android lib, you'll see this:  
 
 You may get a popup requesting you to switch to proximity mode. I just select No since this mode is not easy to read.
 
