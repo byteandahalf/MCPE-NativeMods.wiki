@@ -1,1 +1,0 @@
-Welcome to Byteandahalf's MCPE native mod creating wiki! Please select a chapter from the table of contents on the right.
