@@ -2,7 +2,7 @@
 Once we have IDA open, we will begin to see some weird letters and numbers on the screen. These are instructions in the ARM assembly language. Mobile devices such as Android and iOS devices are powered by a processor running the ARM architecture. Here we will be focusing on armv7(32-bit) exclusively, since MCPE Android does not yet have an arm64(64-bit) build.
 
 ## Registers
-The armv7 processor has 16 main registers.  
+The armv7 processor has 16 main 32-bit registers.  
 `r0-r12` are general purpose registers, they can be used for almost anything.  
 `r13` is the **stack pointer**. This register holds a pointer to the top of **the stack** and should not be changed.  
 `r14` is the link register. Before a Branch with Link (`BL` or `BLX`) is executed, the address of the following instruction is stored into `r14`. `r14` can act as a general purpose register if its value is pushed to **the stack** in the function prologue.  
