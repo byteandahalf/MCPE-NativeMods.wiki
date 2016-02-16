@@ -1,4 +1,4 @@
-Let's get setup to make our first mod.
+Let's setup IDA so that we can start looking through the MCPE code.
 
 ## Setting up IDA
 Let's grab the latest evaluation version of IDA from [the hexrays website](https://www.hex-rays.com/products/ida/support/download_demo.shtml) (click the image for your operating system).
