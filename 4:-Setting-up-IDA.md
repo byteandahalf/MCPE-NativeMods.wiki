@@ -24,7 +24,7 @@ You may get a popup requesting you to switch to proximity mode. I just select No
 ![proximity-view-warning](http://i.imgur.com/2IPZYT1.png)
 
 Now wait a few minutes for IDA to parse the executable. The amount of time this takes depends on the speed of your computer. The output at the bottom will notify you on completion:
-![cool](http://imgur.com/8yIt0aU)
+![finished](http://i.imgur.com/515ogxS.png)
 
 
 First thing's first, let's switch to graph mode since it's easier to read. Click anywhere inside the assembly window and press the space bar. You should switch to a view that looks like this:
