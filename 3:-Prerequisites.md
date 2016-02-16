@@ -2,7 +2,7 @@ To get started making MCPE mods, you will need a few things. For simplicity, we 
 
 ## Knowledge
 * This tutorial assumes you have a basic understanding of the C programming language, including: pointers; addresses; basic data types; and structs.  
-* It is also recommended that you have an understanding of the following C++ features: object structure and virtual function tables (vtables).  
+* It is also recommended that you have an understanding of at least the following C++ features: object structure and virtual function tables (vtables).  
 
 ## Tools  
 **Windows/Mac/Linux**  
