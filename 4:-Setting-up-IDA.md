@@ -1,9 +1,10 @@
 Let's get setup to make our first mod.
 
-## **Windows**
-Find an MCPE apk, which I will not provide. Open it with 7-Zip, or just rename its extension to .zip and extract. Look in the lib/armeabi-v7a/ folder, and extract the libminecraftpe.so file - that's our compiled library, all the compiled C++ code that MCPE uses.
-If you're on iOS, then open the ipa (it must be decrypted first) and look for the file minecraftpe with no extension. This is our library for the iOS version.
-Now, open IDA Evaluation Version (see "Prerequisites") and you will see this window:
+## Setting up IDA
+Let's grab the latest evaluation version of IDA from [the hexrays website](https://www.hex-rays.com/products/ida/support/download_demo.shtml) (click the image for your operating system).
+After you have downloaded this, grab MCPE's library from an apk:
+* Extract the apk using Winrar or 7-zip. If all else fails just open the apk as a zip
+* Navigate to lib/armeabi-v7a, and extract the file libminecraftpe.so from here.
 
 
 ![this window](http://i.imgur.com/eDmPBsc.png)
