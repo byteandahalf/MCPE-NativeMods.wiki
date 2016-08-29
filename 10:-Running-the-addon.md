@@ -11,7 +11,7 @@ The steps below uses the Android NDK, Ant and the Android SDK command-line tools
 3. You can use the [`logcat`](https://developer.android.com/studio/command-line/logcat.html) to monitor `__android_log_print` output. For Android Studio users, an "Android Monitor" tab (Alt-6) would be displayed.
 
 # Windows
-Same as [[Linux|10:-Running-the-addon#Linux]], except that the batch file `$ANDROID_NDK/ndk-build.cmd` should be used instead.
+Same as [[Linux|10:-Running-the-addon#linux]], except that the batch file `$ANDROID_NDK/ndk-build.cmd` should be used instead.
 
 # Android
 AIDE is recommended for development on the device itself.
