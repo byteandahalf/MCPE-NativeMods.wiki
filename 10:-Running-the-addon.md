@@ -8,7 +8,11 @@ The steps below uses the Android NDK, Ant and the Android SDK command-line tools
   * Ant: If you use the template from @zhuowei's template generator, which attaches a `build.xml`, you can use the `ant debug install` command to package and install it.
   * Android Studio: If you use Android Studio, run the `app` target directly. You may want to add the `ndk-build` script as a run-before for the target.
   * Gradle: If you use the Gradle project structure but don't use Android Studio, you can run `gradlew assembleDebug` (or `gradlew assembleJnidebug` if available, which also includes step one).
-3. You can use the [`logcat`](https://developer.android.com/studio/command-line/logcat.html) to monitor `__android_log_print` output. For Android Studio users, an "Android Monitor" tab (Alt-6) would be displayed.
+3. You can use the [`logcat`](https://developer.android.com/studio/command-line/logcat.html) to monitor `__android_log_print` output. For Android Studio users, an "Android Monitor" tab (Alt-6) would be displayed. For example:
+
+```bash
+adb logcat "$LOG_TAG":V *:S
+```
 
 # Windows
 Same as [[Linux|10:-Running-the-addon#linux]], except that the batch file `$ANDROID_NDK/ndk-build.cmd` should be used instead.
