@@ -1,1 +1,0 @@
-This is my Wiki for creating mods for Minecraft PE in C or C++. Please choose a subject from the table of contents.
