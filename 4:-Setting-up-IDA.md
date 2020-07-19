@@ -1,3 +1,9 @@
+# FIXME
+
+Freeware/Demo versions of IDA don't support ARM disassembly.
+
+---
+
 Let's setup IDA so that we can start looking through the MCPE code.
 
 ## Setting up IDA
