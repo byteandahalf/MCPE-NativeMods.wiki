@@ -1,7 +1,7 @@
 Let's setup IDA so that we can start looking through the MCPE code.
 
 ## Setting up IDA
-Let's grab the latest evaluation version of IDA from [the hexrays website](https://www.hex-rays.com/products/ida/support/download_demo.shtml) (click the image for your operating system).
+Let's grab the latest evaluation version of IDA from [the hexrays website](https://www.hex-rays.com/products/ida/support/download_freeware/) (click the image for your operating system).
 After you have downloaded this, grab MCPE's library from an apk:
 * Extract the apk using Winrar or 7-zip. If all else fails just open the apk as a zip
 * Navigate to lib/armeabi-v7a, and extract the file libminecraftpe.so from here.  
