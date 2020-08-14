@@ -1,13 +1,11 @@
-# FIXME
-
-Freeware/Demo versions of IDA don't support ARM disassembly.
-
----
-
 Let's setup IDA so that we can start looking through the MCPE code.
 
 ## Setting up IDA
-Let's grab the latest evaluation version of IDA from [the hexrays website](https://www.hex-rays.com/products/ida/support/download_freeware/) (click the image for your operating system).
+Let's grab evaluation version 6.9 of IDA from [the WayBack machine](https://web.archive.org/web/*/https://out7.hex-rays.com/files/*):
+* Windows: https://web.archive.org/web/*/https://out7.hex-rays.com/files/idademo69_windows.exe
+* Mac: https://web.archive.org/web/*/https://out7.hex-rays.com/files/idademo695_mac.tgz
+* Linux: https://web.archive.org/web/*/https://out7.hex-rays.com/files/idademo695_linux.tgz
+
 After you have downloaded this, grab MCPE's library from an apk:
 * Extract the apk using Winrar or 7-zip. If all else fails just open the apk as a zip
 * Navigate to lib/armeabi-v7a, and extract the file libminecraftpe.so from here.  
