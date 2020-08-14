@@ -1,10 +1,7 @@
 Let's setup IDA so that we can start looking through the MCPE code.
 
 ## Setting up IDA
-Let's grab evaluation version 6.9 of IDA from [the WayBack machine](https://web.archive.org/web/*/https://out7.hex-rays.com/files/*):
-* Windows: https://web.archive.org/web/*/https://out7.hex-rays.com/files/idademo69_windows.exe
-* Mac: https://web.archive.org/web/*/https://out7.hex-rays.com/files/idademo695_mac.tgz
-* Linux: https://web.archive.org/web/*/https://out7.hex-rays.com/files/idademo695_linux.tgz
+* TODO: find working IDA or alternative
 
 After you have downloaded this, grab MCPE's library from an apk:
 * Extract the apk using Winrar or 7-zip. If all else fails just open the apk as a zip
